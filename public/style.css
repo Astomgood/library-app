@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f4f6f8;
+  color: #1b1f24;
+}
+header {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  align-items: center; justify-content: space-between;
+  padding: 16px 5vw; background: #1f4e79; color: #fff;
+}
+header h1 { margin: 0; font-size: 1.4rem; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+nav a { color: #fff; }
+.badge { padding: 4px 10px; border-radius: 999px; background: #ffffff33; font-size: .85rem; }
+.badge.ok { background: #2e7d32; }
+.badge.bad { background: #c62828; }
+
+main {
+  display: grid; gap: 24px; padding: 24px 5vw;
+  grid-template-columns: minmax(260px, 1fr) minmax(0, 2fr);
+}
+section { background: #fff; border-radius: 10px; padding: 20px; }
+h2 { margin-top: 0; font-size: 1.15rem; }
+
+form { display: grid; gap: 12px; }
+label { display: grid; gap: 4px; font-weight: 600; font-size: .9rem; }
+input {
+  font: inherit; padding: 10px 12px; min-height: 44px;
+  border: 1px solid #c5ccd3; border-radius: 8px; width: 100%;
+}
+input:focus { outline: 2px solid #1f4e79; outline-offset: 1px; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+button {
+  font: inherit; min-height: 44px; padding: 8px 16px; cursor: pointer;
+  border: 0; border-radius: 8px; background: #1f4e79; color: #fff;
+}
+button.secondary { background: #e3e8ee; color: #1b1f24; }
+button.danger { background: #fde8e8; color: #b71c1c; }
+button:disabled { opacity: .6; cursor: wait; }
+
+.msg { padding: 10px 12px; border-radius: 8px; }
+.msg.success { background: #e7f5e9; color: #1b5e20; }
+.msg.error { background: #fdecea; color: #b71c1c; }
+
+.list-head { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.list-head h2 { margin: 0; }
+.list-head input { max-width: 260px; }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.card { border: 1px solid #e1e6eb; border-radius: 10px; padding: 14px; }
+.card h3 { margin: 0 0 4px; font-size: 1rem; }
+.card p { margin: 0 0 10px; color: #55606b; }
+.card .actions button { min-height: 38px; padding: 6px 12px; }
+.state { color: #55606b; }
+
+/* Телефон экраны */
+@media (max-width: 760px) {
+  main { grid-template-columns: 1fr; padding: 16px; }
+  header { padding: 14px 16px; }
+  .list-head input { max-width: none; }
+}
+.card .author { color: #1f4e79; font-weight: 600; margin-bottom: 2px; }

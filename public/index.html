@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Электрондық кітапхана</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Электрондық кітапхана</h1>
+    <nav>
+      <a href="#list-section">Кітаптар</a>
+      <a href="#form-section">Қосу</a>
+      <span id="db-status" class="badge">DB: тексерілуде…</span>
+    </nav>
+  </header>
+
+  <main>
+    <section id="form-section">
+      <h2 id="form-title">Жаңа кітап</h2>
+      <form id="book-form" novalidate>
+        <label>Атауы *
+          <input id="f-title" type="text" maxlength="150" placeholder="Мысалы: Абай жолы">
+        </label>
+        <label>Авторы *
+          <input id="f-author" type="text" maxlength="100" placeholder="Мысалы: Мұхтар Әуезов">
+        </label>
+        <label>Жанры *
+          <input id="f-genre" type="text" maxlength="60" placeholder="Мысалы: Роман">
+        </label>
+        <label>Жылы
+          <input id="f-year" type="number" min="1" step="1" placeholder="Мысалы: 1942">
+        </label>
+        <div class="actions">
+          <button id="submit-btn" type="submit">Қосу</button>
+          <button id="cancel-btn" type="button" class="secondary" hidden>Бас тарту</button>
+        </div>
+      </form>
+      <p id="message" class="msg" hidden></p>
+    </section>
+
+    <section id="list-section">
+      <div class="list-head">
+        <h2>Кітаптар тізімі</h2>
+        <input id="search" type="search" placeholder="Атауы, авторы, жанры…">
+      </div>
+      <div id="list" class="grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
